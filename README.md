@@ -1,27 +1,50 @@
 # Smart Electronic Component Calculator
 
-A Python-based calculator for basic electronic circuit calculations.
+A simple Python-based calculator designed to perform basic electronic circuit calculations quickly and easily.
 
 ## Features
 
-- Ohm's Law Calculator
-- Power Calculator
-- Series Resistor Calculator
-- Parallel Resistor Calculator
-- LED Resistor Calculator
+* Ohm's Law Calculator
+* Power Calculator
+
+  * P = VI
+  * P = I²R
+  * P = V²/R
+* Series Resistor Calculator
+* Parallel Resistor Calculator
+* LED Resistor Calculator
 
 ## Technologies Used
 
-- Python
-- Python IDLE
+* Python
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open `main.py` using Python IDLE.
-3. Press `F5` to run the program.
-4. Select the required calculator from the menu.
+1. Clone or download this repository.
+2. Open the project folder in a terminal.
+3. Run the following command:
+
+```bash
+python main.py
+```
+
+## Screenshots
+
+### Project Output
+
+![Smart Electronic Component Calculator](output.jpeg)
+
+## Project Structure
+
+```text
+Smart-Electronic-Component-Calculator/
+│
+├── main.py
+├── README.md
+└── output.jpeg
+```
 
 ## Author
 
-Nithyasri N
+**Nithyasri N**
+
