@@ -32,7 +32,8 @@ python main.py
 
 ### Project Output
 
-Output.jpeg
+
+![Smart Electronic Component Calculator](output.jpeg)
 
 
 ## Project Structure
